@@ -21,6 +21,7 @@ Core Framework
     pystra.model
     pystra.analysis
     pystra.system
+    pystra.system_form
 
 Reliability Methods
 -------------------
@@ -61,6 +62,16 @@ Load Combinations & Calibration
     pystra.fbc
     pystra.loadcomb
     pystra.calibration
+
+Design Decision Optimization
+----------------------------
+
+.. autosummary::
+    :toctree: gen
+    :template: custom-module-template.rst
+    :recursive:
+
+    pystra.ddo
 
 Distributions
 -------------
